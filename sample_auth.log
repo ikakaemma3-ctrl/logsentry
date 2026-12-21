@@ -49,3 +49,9 @@
 2026-12-21 09:49:00 user=ada ip=192.168.1.20 status=FAILED
 2026-12-21 09:50:00 user=ada ip=192.168.1.12 status=FAILED
 this is a broken line
+2026-12-21 10:00:05 user=admin ip=192.168.1.99 status=FAILED
+2026-12-21 10:00:15 user=admin ip=192.168.1.99 status=FAILED
+2026-12-21 10:00:25 user=admin ip=192.168.1.99 status=FAILED
+2026-12-21 10:00:35 user=admin ip=192.168.1.99 status=FAILED
+2026-12-21 10:00:45 user=admin ip=192.168.1.99 status=FAILED
+2026-12-21 10:00:55 user=admin ip=192.168.1.99 status=FAILED
