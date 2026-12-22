@@ -1,0 +1,2 @@
+time,ip,user,count,rule
+2026-12-21 10:00:05,203.0.113.50,root,6,5+ failed logins in 120s

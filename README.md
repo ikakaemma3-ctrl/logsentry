@@ -7,3 +7,12 @@ Parses login logs and summarizes successful and failed logins.
 Flags an IP with 5 or more failed logins within 2 minutes. Change `THRESHOLD` and `WINDOW` at the top of `logsentry.py`.
 
 Run: `python3 logsentry.py` | Test: `python3 -m pytest`
+
+## Real log formats (Week 3)
+Supports Linux `auth.log` (sshd) lines as well as the simple format.
+
+    python3 logsentry.py --format linux sample_auth_linux.log
+
+Alerts are saved to `alerts.csv` and `alerts.json`. Missing, empty or unreadable files give a clear error message instead of a crash.
+
+All sample data is fake. Never commit real logs, usernames or IPs.
