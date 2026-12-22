@@ -16,3 +16,20 @@ Supports Linux `auth.log` (sshd) lines as well as the simple format.
 Alerts are saved to `alerts.csv` and `alerts.json`. Missing, empty or unreadable files give a clear error message instead of a crash.
 
 All sample data is fake. Never commit real logs, usernames or IPs.
+
+## Dashboard (Week 4)
+Upload a log file and see totals, failed logins over time, flagged IPs and top offenders.
+
+### Setup
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    streamlit run app.py
+
+Use `sample_auth.log` (simple format) or `sample_auth_linux.log` (linux format).
+
+### Incident summary
+See [INCIDENT.md](INCIDENT.md).
+
+### Screenshots
+Add your screenshots to a `screenshots/` folder and link them here.
