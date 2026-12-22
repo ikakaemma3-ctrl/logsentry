@@ -33,3 +33,6 @@ See [INCIDENT.md](INCIDENT.md).
 
 ### Screenshots
 Add your screenshots to a `screenshots/` folder and link them here.
+
+![Dashboard](screenshots/Screenshot%20From%202026-12-22%2012-41-17.png)
+![Flagged IPs](screenshots/Screenshot%20From%202026-12-22%2012-42-00.png)
